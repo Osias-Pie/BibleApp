@@ -1,11 +1,10 @@
 package com.isgg.bibleapp.ui.molecules
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -19,9 +18,8 @@ import com.isgg.bibleapp.ui.atoms.VerseTranslationLabel
 import com.isgg.bibleapp.ui.theme.BibleAppTheme
 
 /**
- * Molecule : en-tête du verset.
- * Row [ Column(livre + traduction) prend weight(1f) | Spacer | badge référence ]
- * Le weight(1f) pousse le badge à droite et évite qu'un nom de livre long chevauche le badge.
+ * Molécule : en-tête d'un verset.
+ * Colonne (livre + traduction) avec weight(1f), badge de référence à droite.
  */
 @Composable
 fun VerseHeaderMolecule(
@@ -32,14 +30,16 @@ fun VerseHeaderMolecule(
 ) {
     Row(
         modifier = modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.CenterVertically
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         Column(modifier = Modifier.weight(1f)) {
             VerseBookTitle(text = book)
-            Spacer(modifier = Modifier.height(2.dp))
-            VerseTranslationLabel(text = translation)
+            VerseTranslationLabel(
+                text = translation,
+                modifier = Modifier.padding(top = 2.dp)
+            )
         }
-        Spacer(modifier = Modifier.width(12.dp))
         VerseReferenceBadge(text = reference)
     }
 }
@@ -51,7 +51,8 @@ private fun VerseHeaderMoleculePreview() {
         VerseHeaderMolecule(
             book = stringResource(R.string.verse_jer_7_7_book),
             reference = stringResource(R.string.verse_jer_7_7_ref),
-            translation = stringResource(R.string.translation_lsg)
+            translation = stringResource(R.string.translation_lsg),
+            modifier = Modifier.padding(16.dp)
         )
     }
 }
