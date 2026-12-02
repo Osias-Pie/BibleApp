@@ -7,10 +7,10 @@ selon l'approche Atomic Assembly et le flux de données unidirectionnel (UDF).
 
 | Membre | Branche | Tâches |
 |---|---|---|
-| NOM 1 | `feat/atoms-resources` | `strings.xml` (Jérémie 7:7 + 5 versets + labels UI), modèle `Verse` + `sampleVerses`, atoms + previews, thème |
-| NOM 2 | `feat/molecules` | `VerseHeaderMolecule`, `VerseActionsRow` (stateless, lambdas UDF) + previews |
-| NOM 3 | `feat/verse-card` | `VerseCard` (Material 3 Card, `weight(1f)`) + preview |
-| NOM 4 | `feat/reading-screen` | `BibleReadingScreen` (Scaffold, TopAppBar, innerPadding, LazyColumn), `MainActivity`, README |
+| ADJALA Odile | `feat/atoms-resources` | `strings.xml` (Jérémie 7:7 + 5 versets + labels UI), modèle `Verse` + `sampleVerses`, atoms + previews, thème |
+| AGUIAH-DAHO Rich-christ | `feat/molecules` | `VerseHeaderMolecule`, `VerseActionsRow` (stateless, lambdas UDF) + previews |
+| KPASSI Gildas | `feat/verse-card` | `VerseCard` (Material 3 Card, `weight(1f)`) + preview |
+| LANTONKPODE Osias-Pie | `feat/reading-screen` | `BibleReadingScreen` (Scaffold, TopAppBar, innerPadding, LazyColumn), `MainActivity`, README |
 
 ## Architecture
 
