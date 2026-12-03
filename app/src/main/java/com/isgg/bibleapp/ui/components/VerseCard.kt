@@ -77,3 +77,18 @@ private fun VerseCardPreview() {
         )
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+private fun VerseCardBookmarkedPreview() {
+    BibleAppTheme {
+        VerseCard(
+            verse = sampleVerses.first(),
+            isBookmarked = true,
+            onBookmarkClick = {},
+            onShareClick = {},
+            onCopyClick = {},
+            modifier = Modifier.padding(16.dp)
+        )
+    }
+}
