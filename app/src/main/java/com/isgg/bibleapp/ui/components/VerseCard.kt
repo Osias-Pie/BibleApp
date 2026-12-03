@@ -65,11 +65,11 @@ fun VerseCard(
 
 @Preview(showBackground = true)
 @Composable
-private fun VerseCardPreview() {
+private fun VerseCardBookmarkedPreview() {
     BibleAppTheme {
         VerseCard(
             verse = sampleVerses.first(),
-            isBookmarked = false,
+            isBookmarked = true,
             onBookmarkClick = {},
             onShareClick = {},
             onCopyClick = {},
@@ -77,3 +77,4 @@ private fun VerseCardPreview() {
         )
     }
 }
+
