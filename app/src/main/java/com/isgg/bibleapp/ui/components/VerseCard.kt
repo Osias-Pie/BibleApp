@@ -55,9 +55,9 @@ fun VerseCard(
             HorizontalDivider(modifier = Modifier.padding(end = 8.dp))
             VerseActionsRow(
                 isBookmarked = isBookmarked,
-                onBookmarkClick = onBookmarkClick,
-                onShareClick = onShareClick,
-                onCopyClick = onCopyClick
+               onToggleBookmark = onBookmarkClick,
+                onShare = onShareClick,
+                onCopy = onCopyClick
             )
         }
     }
