@@ -8,3 +8,12 @@
 /captures/
 .externalNativeBuild/
 .cxx/
+
+# Clefs et mots de passe
+keystore.properties
+*.jks
+*.keystore
+
+*.apk
+*.aab
+.kotlin/
