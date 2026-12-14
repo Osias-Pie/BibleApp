@@ -11,28 +11,24 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.isgg.bibleapp.model.Verse
-import com.isgg.bibleapp.model.sampleVerses
+import com.isgg.bibleapp.model.DisplayVerse
 import com.isgg.bibleapp.ui.atoms.VerseBodyText
 import com.isgg.bibleapp.ui.molecules.VerseActionsRow
 import com.isgg.bibleapp.ui.molecules.VerseHeaderMolecule
-import com.isgg.bibleapp.ui.theme.BibleAppTheme
 
 /**
- * Composant réutilisable : une carte Material 3 pour UN verset.
- * Stateless : reçoit le verset + isBookmarked, remonte les événements par lambdas.
+ * Composant réutilisable pour UN verset dynamique de la Bible.
  */
 @Composable
 fun VerseCard(
-    verse: Verse,
-    isBookmarked: Boolean,
+    verse: DisplayVerse,
     onBookmarkClick: () -> Unit,
     onShareClick: () -> Unit,
     onCopyClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    fontSizeSp: Float = 16f,
+    translationLabel: String = "Bible Crampon 1923"
 ) {
     Card(
         modifier = modifier.fillMaxWidth(),
@@ -41,54 +37,25 @@ fun VerseCard(
     ) {
         Column(modifier = Modifier.padding(start = 16.dp, end = 8.dp, top = 16.dp, bottom = 4.dp)) {
             VerseHeaderMolecule(
-                book = stringResource(verse.bookRes),
-                reference = stringResource(verse.referenceRes),
-                translation = stringResource(verse.translationRes),
+                book = verse.bookName,
+                reference = "${verse.chapter}:${verse.verseNumber}",
+                translation = translationLabel,
                 modifier = Modifier.padding(end = 8.dp)
             )
             Spacer(modifier = Modifier.height(12.dp))
             VerseBodyText(
-                text = stringResource(verse.textRes),
+                text = verse.text,
+                fontSizeSp = fontSizeSp,
                 modifier = Modifier.padding(end = 8.dp)
             )
             Spacer(modifier = Modifier.height(8.dp))
             HorizontalDivider(modifier = Modifier.padding(end = 8.dp))
             VerseActionsRow(
-                isBookmarked = isBookmarked,
-               onToggleBookmark = onBookmarkClick,
-                onShare = onShareClick,
-                onCopy = onCopyClick
+                isBookmarked = verse.isFavorite,
+                onBookmarkClick = onBookmarkClick,
+                onShareClick = onShareClick,
+                onCopyClick = onCopyClick
             )
         }
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseCardPreview() {
-    BibleAppTheme {
-        VerseCard(
-            verse = sampleVerses.first(),
-            isBookmarked = false,
-            onBookmarkClick = {},
-            onShareClick = {},
-            onCopyClick = {},
-            modifier = Modifier.padding(16.dp)
-        )
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseCardBookmarkedPreview() {
-    BibleAppTheme {
-        VerseCard(
-            verse = sampleVerses.first(),
-            isBookmarked = true,
-            onBookmarkClick = {},
-            onShareClick = {},
-            onCopyClick = {},
-            modifier = Modifier.padding(16.dp)
-        )
     }
 }

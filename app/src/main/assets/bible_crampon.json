@@ -1,0 +1,893 @@
+[
+  {
+    "id": 1,
+    "name": "Genèse",
+    "abbreviation": "Gn",
+    "testament": "OT",
+    "category": "Pentateuque",
+    "displayOrder": 1,
+    "chapterCount": 50,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Au commencement, Dieu créa le ciel et la terre." },
+          { "verseNumber": 2, "text": "La terre était informe et vide; il y avait des ténèbres à la surface de l'abîme, et l'esprit de Dieu se mouvait au-dessus des eaux." },
+          { "verseNumber": 3, "text": "Dieu dit: « Que la lumière soit! » Et la lumière fut." },
+          { "verseNumber": 4, "text": "Dieu vit que la lumière était bonne; et Dieu sépara la lumière d'avec les ténèbres." },
+          { "verseNumber": 5, "text": "Dieu appela la lumière Jour, et il appela les ténèbres Nuit. Ainsi, il y eut un soir, et il y eut un matin: ce fut le premier jour." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Exode",
+    "abbreviation": "Ex",
+    "testament": "OT",
+    "category": "Pentateuque",
+    "displayOrder": 2,
+    "chapterCount": 40,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Voici les noms des fils d'Israël, venus en Égypte avec Jacob, chacun avec sa famille:" },
+          { "verseNumber": 2, "text": "Ruben, Siméon, Lévi, Juda," },
+          { "verseNumber": 3, "text": "Issachar, Zabulon, Benjamin," },
+          { "verseNumber": 4, "text": "Dan, Nephthali, Gad et Aser." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Lévitique",
+    "abbreviation": "Lv",
+    "testament": "OT",
+    "category": "Pentateuque",
+    "displayOrder": 3,
+    "chapterCount": 27,
+    "chapters": []
+  },
+  {
+    "id": 4,
+    "name": "Nombres",
+    "abbreviation": "Nb",
+    "testament": "OT",
+    "category": "Pentateuque",
+    "displayOrder": 4,
+    "chapterCount": 36,
+    "chapters": []
+  },
+  {
+    "id": 5,
+    "name": "Deutéronome",
+    "abbreviation": "Dt",
+    "testament": "OT",
+    "category": "Pentateuque",
+    "displayOrder": 5,
+    "chapterCount": 34,
+    "chapters": []
+  },
+  {
+    "id": 6,
+    "name": "Josué",
+    "abbreviation": "Jos",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 6,
+    "chapterCount": 24,
+    "chapters": []
+  },
+  {
+    "id": 7,
+    "name": "Juges",
+    "abbreviation": "Jg",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 7,
+    "chapterCount": 21,
+    "chapters": []
+  },
+  {
+    "id": 8,
+    "name": "Ruth",
+    "abbreviation": "Rt",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 8,
+    "chapterCount": 4,
+    "chapters": []
+  },
+  {
+    "id": 9,
+    "name": "1 Samuel",
+    "abbreviation": "1 S",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 9,
+    "chapterCount": 31,
+    "chapters": []
+  },
+  {
+    "id": 10,
+    "name": "2 Samuel",
+    "abbreviation": "2 S",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 10,
+    "chapterCount": 24,
+    "chapters": []
+  },
+  {
+    "id": 11,
+    "name": "1 Rois",
+    "abbreviation": "1 R",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 11,
+    "chapterCount": 22,
+    "chapters": []
+  },
+  {
+    "id": 12,
+    "name": "2 Rois",
+    "abbreviation": "2 R",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 12,
+    "chapterCount": 25,
+    "chapters": []
+  },
+  {
+    "id": 13,
+    "name": "1 Chroniques",
+    "abbreviation": "1 Ch",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 13,
+    "chapterCount": 29,
+    "chapters": []
+  },
+  {
+    "id": 14,
+    "name": "2 Chroniques",
+    "abbreviation": "2 Ch",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 14,
+    "chapterCount": 36,
+    "chapters": []
+  },
+  {
+    "id": 15,
+    "name": "Esdras",
+    "abbreviation": "Esd",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 15,
+    "chapterCount": 10,
+    "chapters": []
+  },
+  {
+    "id": 16,
+    "name": "Néhémie",
+    "abbreviation": "Né",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 16,
+    "chapterCount": 13,
+    "chapters": []
+  },
+  {
+    "id": 17,
+    "name": "Tobie",
+    "abbreviation": "Tb",
+    "testament": "OT",
+    "category": "Livres historiques (deutérocanoniques)",
+    "displayOrder": 17,
+    "chapterCount": 14,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Livre des paroles de Tobie, fils de Tobiel, fils d'Ananiel, fils d'Aduel, fils de Gabaël, de la race d'Asiel, de la tribu de Nephthali," },
+          { "verseNumber": 2, "text": "qui fut emmené captif, au temps de Shalmanésar, roi des Assyriens, de Thisbé, ville située à droite de Cédès de Nephthali, dans la haute Galilée, au-dessus d'Aser." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Judith",
+    "abbreviation": "Jdt",
+    "testament": "OT",
+    "category": "Livres historiques (deutérocanoniques)",
+    "displayOrder": 18,
+    "chapterCount": 16,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Arphaxad, roi des Mèdes, avait soumis à son empire beaucoup de nations, et il avait bâti une ville très puissante, qu'il nomma Ecbatane." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Esther",
+    "abbreviation": "Est",
+    "testament": "OT",
+    "category": "Livres historiques",
+    "displayOrder": 19,
+    "chapterCount": 10,
+    "chapters": []
+  },
+  {
+    "id": 20,
+    "name": "1 Maccabées",
+    "abbreviation": "1 Ma",
+    "testament": "OT",
+    "category": "Livres historiques (deutérocanoniques)",
+    "displayOrder": 20,
+    "chapterCount": 16,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Alexandre, fils de Philippe, le Macédonien, qui vint du pays de Cettim, ayant battu Darius, roi des Perses et des Mèdes, régna à sa place, d'abord sur la Grèce." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "2 Maccabées",
+    "abbreviation": "2 Ma",
+    "testament": "OT",
+    "category": "Livres historiques (deutérocanoniques)",
+    "displayOrder": 21,
+    "chapterCount": 15,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Aux frères juifs qui sont dans toute l'Égypte, salut. Les frères juifs qui sont à Jérusalem et dans le pays de Judée leur souhaitent paix et bonheur." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Job",
+    "abbreviation": "Jb",
+    "testament": "OT",
+    "category": "Livres sapientiaux",
+    "displayOrder": 22,
+    "chapterCount": 42,
+    "chapters": []
+  },
+  {
+    "id": 23,
+    "name": "Psaumes",
+    "abbreviation": "Ps",
+    "testament": "OT",
+    "category": "Livres sapientiaux",
+    "displayOrder": 23,
+    "chapterCount": 150,
+    "chapters": [
+      {
+        "chapterNumber": 23,
+        "verses": [
+          { "verseNumber": 1, "text": "L'Éternel est mon berger: je ne manquerai de rien." },
+          { "verseNumber": 2, "text": "Il me fait reposer dans de meurs pâturages, Il me dirige près des eaux paisibles." },
+          { "verseNumber": 3, "text": "Il restaure mon âme, Il me conduit dans les sentiers de la justice, À cause de son nom." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Proverbes",
+    "abbreviation": "Pr",
+    "testament": "OT",
+    "category": "Livres sapientiaux",
+    "displayOrder": 24,
+    "chapterCount": 31,
+    "chapters": []
+  },
+  {
+    "id": 25,
+    "name": "Ecclésiaste",
+    "abbreviation": "Qo",
+    "testament": "OT",
+    "category": "Livres sapientiaux",
+    "displayOrder": 25,
+    "chapterCount": 12,
+    "chapters": []
+  },
+  {
+    "id": 26,
+    "name": "Cantique des Cantiques",
+    "abbreviation": "Ct",
+    "testament": "OT",
+    "category": "Livres sapientiaux",
+    "displayOrder": 26,
+    "chapterCount": 8,
+    "chapters": []
+  },
+  {
+    "id": 27,
+    "name": "Sagesse",
+    "abbreviation": "Sg",
+    "testament": "OT",
+    "category": "Livres sapientiaux (deutérocanoniques)",
+    "displayOrder": 27,
+    "chapterCount": 19,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Aimez la justice, vous qui jugez la terre, pensez au Seigneur avec droiture, et cherchez-le avec simplicité de cœur." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Siracide",
+    "abbreviation": "Si",
+    "testament": "OT",
+    "category": "Livres sapientiaux (deutérocanoniques)",
+    "displayOrder": 28,
+    "chapterCount": 51,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Toute sagesse vient du Seigneur Dieu, et elle demeure avec lui à jamais." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Isaïe",
+    "abbreviation": "Is",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 29,
+    "chapterCount": 66,
+    "chapters": []
+  },
+  {
+    "id": 30,
+    "name": "Jérémie",
+    "abbreviation": "Jr",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 30,
+    "chapterCount": 52,
+    "chapters": [
+      {
+        "chapterNumber": 7,
+        "verses": [
+          { "verseNumber": 7, "text": "Alors je vous ferai demeurer dans ce lieu, dans le pays que j'ai donné à vos pères, d'éternité en éternité." }
+        ]
+      },
+      {
+        "chapterNumber": 29,
+        "verses": [
+          { "verseNumber": 11, "text": "Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Lamentations",
+    "abbreviation": "Lm",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 31,
+    "chapterCount": 5,
+    "chapters": []
+  },
+  {
+    "id": 32,
+    "name": "Baruch",
+    "abbreviation": "Ba",
+    "testament": "OT",
+    "category": "Prophètes (deutérocanoniques)",
+    "displayOrder": 32,
+    "chapterCount": 6,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Voici les paroles du livre qu'écrivit Baruch, fils de Nérias, fils de Maasias, fils de Sédécias, fils d'Asadias, fils de Helcias, à Babylone." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Ézéchiel",
+    "abbreviation": "Éz",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 33,
+    "chapterCount": 48,
+    "chapters": []
+  },
+  {
+    "id": 34,
+    "name": "Daniel",
+    "abbreviation": "Dn",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 34,
+    "chapterCount": 14,
+    "chapters": []
+  },
+  {
+    "id": 35,
+    "name": "Osée",
+    "abbreviation": "Os",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 35,
+    "chapterCount": 14,
+    "chapters": []
+  },
+  {
+    "id": 36,
+    "name": "Joël",
+    "abbreviation": "Jl",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 36,
+    "chapterCount": 4,
+    "chapters": []
+  },
+  {
+    "id": 37,
+    "name": "Amos",
+    "abbreviation": "Am",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 37,
+    "chapterCount": 9,
+    "chapters": []
+  },
+  {
+    "id": 38,
+    "name": "Abdias",
+    "abbreviation": "Ab",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 38,
+    "chapterCount": 1,
+    "chapters": []
+  },
+  {
+    "id": 39,
+    "name": "Jonas",
+    "abbreviation": "Jon",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 39,
+    "chapterCount": 4,
+    "chapters": []
+  },
+  {
+    "id": 40,
+    "name": "Michée",
+    "abbreviation": "Mi",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 40,
+    "chapterCount": 7,
+    "chapters": []
+  },
+  {
+    "id": 41,
+    "name": "Nahum",
+    "abbreviation": "Na",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 41,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 42,
+    "name": "Habacuc",
+    "abbreviation": "Ha",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 42,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 43,
+    "name": "Sophonie",
+    "abbreviation": "So",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 43,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 44,
+    "name": "Aggée",
+    "abbreviation": "Ag",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 44,
+    "chapterCount": 2,
+    "chapters": []
+  },
+  {
+    "id": 45,
+    "name": "Zacharie",
+    "abbreviation": "Za",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 45,
+    "chapterCount": 14,
+    "chapters": []
+  },
+  {
+    "id": 46,
+    "name": "Malachie",
+    "abbreviation": "Ml",
+    "testament": "OT",
+    "category": "Prophètes",
+    "displayOrder": 46,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 47,
+    "name": "Matthieu",
+    "abbreviation": "Mt",
+    "testament": "NT",
+    "category": "Évangiles",
+    "displayOrder": 47,
+    "chapterCount": 28,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Généalogie de Jésus-Christ, fils de David, fils d'Abraham." },
+          { "verseNumber": 2, "text": "Abraham engendra Isaac; Isaac engendra Jacob; Jacob engendra Juda et ses frères;" }
+        ]
+      },
+      {
+        "chapterNumber": 5,
+        "verses": [
+          { "verseNumber": 1, "text": "Voyant la foule, Jésus monta sur la montagne; et, après qu'il se fut assis, ses disciples s'approchèrent de lui." },
+          { "verseNumber": 2, "text": "Puis, ouvrant la bouche, il les enseignait, et disait:" },
+          { "verseNumber": 3, "text": "Heureux les pauvres en esprit, car le royaume des cieux est à eux!" },
+          { "verseNumber": 4, "text": "Heureux les affligés, car ils seront consolés!" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Marc",
+    "abbreviation": "Mc",
+    "testament": "NT",
+    "category": "Évangiles",
+    "displayOrder": 48,
+    "chapterCount": 16,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Commencement de l'Évangile de Jésus-Christ, Fils de Dieu." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Luc",
+    "abbreviation": "Lc",
+    "testament": "NT",
+    "category": "Évangiles",
+    "displayOrder": 49,
+    "chapterCount": 24,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Plusieurs ayant entrepris de composer un récit des événements qui se sont accomplis parmi nous..." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Jean",
+    "abbreviation": "Jn",
+    "testament": "NT",
+    "category": "Évangiles",
+    "displayOrder": 50,
+    "chapterCount": 21,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu." },
+          { "verseNumber": 2, "text": "Elle était au commencement avec Dieu." },
+          { "verseNumber": 3, "text": "Toutes choses ont été faites par elle, et rien de ce qui a été fait n'a été fait sans elle." },
+          { "verseNumber": 14, "text": "Et la Parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité." }
+        ]
+      },
+      {
+        "chapterNumber": 3,
+        "verses": [
+          { "verseNumber": 16, "text": "Car Dieu a tellement aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Actes des Apôtres",
+    "abbreviation": "Ac",
+    "testament": "NT",
+    "category": "Actes",
+    "displayOrder": 51,
+    "chapterCount": 28,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Théophile, j'ai parlé, dans mon premier livre, de tout ce que Jésus a commencé de faire et d'enseigner dès le commencement..." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Romains",
+    "abbreviation": "Rm",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 52,
+    "chapterCount": 16,
+    "chapters": []
+  },
+  {
+    "id": 53,
+    "name": "1 Corinthiens",
+    "abbreviation": "1 Co",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 53,
+    "chapterCount": 16,
+    "chapters": []
+  },
+  {
+    "id": 54,
+    "name": "2 Corinthiens",
+    "abbreviation": "2 Co",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 54,
+    "chapterCount": 13,
+    "chapters": []
+  },
+  {
+    "id": 55,
+    "name": "Galates",
+    "abbreviation": "Ga",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 55,
+    "chapterCount": 6,
+    "chapters": []
+  },
+  {
+    "id": 56,
+    "name": "Éphésiens",
+    "abbreviation": "Ép",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 56,
+    "chapterCount": 6,
+    "chapters": []
+  },
+  {
+    "id": 57,
+    "name": "Philippiens",
+    "abbreviation": "Ph",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 57,
+    "chapterCount": 4,
+    "chapters": [
+      {
+        "chapterNumber": 4,
+        "verses": [
+          { "verseNumber": 13, "text": "Je puis tout par celui qui me fortifie." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Colossiens",
+    "abbreviation": "Col",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 58,
+    "chapterCount": 4,
+    "chapters": []
+  },
+  {
+    "id": 59,
+    "name": "1 Thessaloniciens",
+    "abbreviation": "1 Th",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 59,
+    "chapterCount": 5,
+    "chapters": []
+  },
+  {
+    "id": 60,
+    "name": "2 Thessaloniciens",
+    "abbreviation": "2 Th",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 60,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 61,
+    "name": "1 Timothée",
+    "abbreviation": "1 Tm",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 61,
+    "chapterCount": 6,
+    "chapters": []
+  },
+  {
+    "id": 62,
+    "name": "2 Timothée",
+    "abbreviation": "2 Tm",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 62,
+    "chapterCount": 4,
+    "chapters": []
+  },
+  {
+    "id": 63,
+    "name": "Tite",
+    "abbreviation": "Tt",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 63,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 64,
+    "name": "Philémon",
+    "abbreviation": "Phm",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 64,
+    "chapterCount": 1,
+    "chapters": []
+  },
+  {
+    "id": 65,
+    "name": "Hébreux",
+    "abbreviation": "He",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 65,
+    "chapterCount": 13,
+    "chapters": []
+  },
+  {
+    "id": 66,
+    "name": "Jacques",
+    "abbreviation": "Jc",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 66,
+    "chapterCount": 5,
+    "chapters": []
+  },
+  {
+    "id": 67,
+    "name": "1 Pierre",
+    "abbreviation": "1 P",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 67,
+    "chapterCount": 5,
+    "chapters": []
+  },
+  {
+    "id": 68,
+    "name": "2 Pierre",
+    "abbreviation": "2 P",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 68,
+    "chapterCount": 3,
+    "chapters": []
+  },
+  {
+    "id": 69,
+    "name": "1 Jean",
+    "abbreviation": "1 Jn",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 69,
+    "chapterCount": 5,
+    "chapters": []
+  },
+  {
+    "id": 70,
+    "name": "2 Jean",
+    "abbreviation": "2 Jn",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 70,
+    "chapterCount": 1,
+    "chapters": []
+  },
+  {
+    "id": 71,
+    "name": "3 Jean",
+    "abbreviation": "3 Jn",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 71,
+    "chapterCount": 1,
+    "chapters": []
+  },
+  {
+    "id": 72,
+    "name": "Jude",
+    "abbreviation": "Jude",
+    "testament": "NT",
+    "category": "Épîtres",
+    "displayOrder": 72,
+    "chapterCount": 1,
+    "chapters": []
+  },
+  {
+    "id": 73,
+    "name": "Apocalypse",
+    "abbreviation": "Ap",
+    "testament": "NT",
+    "category": "Apocalypse",
+    "displayOrder": 73,
+    "chapterCount": 22,
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "verses": [
+          { "verseNumber": 1, "text": "Révélation de Jésus-Christ, que Dieu lui a donnée pour montrer à ses serviteurs les choses qui doivent arriver bientôt..." }
+        ]
+      }
+    ]
+  }
+]

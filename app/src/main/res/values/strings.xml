@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">BibleApp</string>
+    <string name="app_name">Bible Catholique</string>
 
     <!-- Labels UI -->
-    <string name="screen_title">Lecture de la Bible</string>
+    <string name="screen_title">Bible Catholique</string>
     <string name="action_bookmark">Ajouter aux favoris</string>
     <string name="action_unbookmark">Retirer des favoris</string>
     <string name="action_share">Partager le verset</string>

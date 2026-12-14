@@ -19,10 +19,11 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.isgg.bibleapp.R
 import com.isgg.bibleapp.ui.theme.BibleAppTheme
 
-/** Atom 1 : badge de référence (ex. "7:7"). Ordre des Modifier : clip -> background -> padding. */
+/** Atom 1 : badge de référence (ex. "7:7"). */
 @Composable
 fun VerseReferenceBadge(text: String, modifier: Modifier = Modifier) {
     Box(
@@ -50,7 +51,7 @@ fun VerseBookTitle(text: String, modifier: Modifier = Modifier) {
     )
 }
 
-/** Atom 3 : libellé de la traduction (ex. "Louis Segond 1910"). */
+/** Atom 3 : libellé de la traduction (ex. "Bible Crampon 1923"). */
 @Composable
 fun VerseTranslationLabel(text: String, modifier: Modifier = Modifier) {
     Text(
@@ -61,18 +62,22 @@ fun VerseTranslationLabel(text: String, modifier: Modifier = Modifier) {
     )
 }
 
-/** Atom 4 : corps du verset (typographie bodyLarge). */
+/** Atom 4 : corps du verset (typographie modifiable par taille de police). */
 @Composable
-fun VerseBodyText(text: String, modifier: Modifier = Modifier) {
+fun VerseBodyText(
+    text: String,
+    modifier: Modifier = Modifier,
+    fontSizeSp: Float = 16f
+) {
     Text(
         text = text,
         modifier = modifier,
-        style = MaterialTheme.typography.bodyLarge,
+        style = MaterialTheme.typography.bodyLarge.copy(fontSize = fontSizeSp.sp),
         color = MaterialTheme.colorScheme.onSurface
     )
 }
 
-/** Atom 5 : icône d'action cliquable, avec contentDescription pour l'accessibilité. */
+/** Atom 5 : icône d'action cliquable avec accessibilité. */
 @Composable
 fun ActionIconAtom(
     icon: ImageVector,
@@ -83,56 +88,5 @@ fun ActionIconAtom(
 ) {
     IconButton(onClick = onClick, modifier = modifier) {
         Icon(imageVector = icon, contentDescription = contentDescription, tint = tint)
-    }
-}
-
-// ---------- Previews ----------
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseReferenceBadgePreview() {
-    BibleAppTheme { VerseReferenceBadge(text = stringResource(R.string.verse_jer_7_7_ref)) }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseBookTitlePreview() {
-    BibleAppTheme { VerseBookTitle(text = stringResource(R.string.verse_jer_7_7_book)) }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseTranslationLabelPreview() {
-    BibleAppTheme { VerseTranslationLabel(text = stringResource(R.string.translation_lsg)) }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun VerseBodyTextPreview() {
-    BibleAppTheme { VerseBodyText(text = stringResource(R.string.verse_jer_7_7_text)) }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun ActionIconAtomPreview() {
-    BibleAppTheme {
-        ActionIconAtom(
-            icon = Icons.Filled.Share,
-            contentDescription = stringResource(R.string.action_share),
-            onClick = {}
-        )
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun ActionIconAtomBookmarkedPreview() {
-    BibleAppTheme {
-        ActionIconAtom(
-            icon = Icons.Filled.Favorite,
-            contentDescription = stringResource(R.string.action_unbookmark),
-            onClick = {},
-            tint = MaterialTheme.colorScheme.primary
-        )
     }
 }
